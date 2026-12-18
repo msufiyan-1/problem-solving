@@ -8,6 +8,7 @@
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/msufiyan-1/problem-solving/tree/master/0049-group-anagrams) |
 | [0392-is-subsequence](https://github.com/msufiyan-1/problem-solving/tree/master/0392-is-subsequence) |
 ## Dynamic Programming
 |  |
@@ -16,9 +17,18 @@
 ## Array
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/msufiyan-1/problem-solving/tree/master/0049-group-anagrams) |
 | [0136-single-number](https://github.com/msufiyan-1/problem-solving/tree/master/0136-single-number) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/msufiyan-1/problem-solving/tree/master/0136-single-number) |
+## Hash Table
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/msufiyan-1/problem-solving/tree/master/0049-group-anagrams) |
+## Sorting
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/msufiyan-1/problem-solving/tree/master/0049-group-anagrams) |
 <!---LeetCode Topics End-->
