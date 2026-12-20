@@ -9,6 +9,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/msufiyan-1/problem-solving/tree/master/0049-group-anagrams) |
+| [0171-excel-sheet-column-number](https://github.com/msufiyan-1/problem-solving/tree/master/0171-excel-sheet-column-number) |
 | [0392-is-subsequence](https://github.com/msufiyan-1/problem-solving/tree/master/0392-is-subsequence) |
 ## Dynamic Programming
 |  |
@@ -31,4 +32,8 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/msufiyan-1/problem-solving/tree/master/0049-group-anagrams) |
+## Math
+|  |
+| ------- |
+| [0171-excel-sheet-column-number](https://github.com/msufiyan-1/problem-solving/tree/master/0171-excel-sheet-column-number) |
 <!---LeetCode Topics End-->
