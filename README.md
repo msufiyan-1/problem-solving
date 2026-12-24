@@ -36,4 +36,9 @@
 |  |
 | ------- |
 | [0171-excel-sheet-column-number](https://github.com/msufiyan-1/problem-solving/tree/master/0171-excel-sheet-column-number) |
+| [0319-bulb-switcher](https://github.com/msufiyan-1/problem-solving/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/msufiyan-1/problem-solving/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
