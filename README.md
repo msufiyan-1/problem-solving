@@ -48,4 +48,12 @@
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/msufiyan-1/problem-solving/tree/master/2053-kth-distinct-string-in-an-array) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/msufiyan-1/problem-solving/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/msufiyan-1/problem-solving/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
